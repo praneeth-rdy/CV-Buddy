@@ -1,6 +1,6 @@
 # Architecture
 
-CV Buddy is a static HTML, CSS, and JavaScript application. It has no application server, database, framework, package installation, or build step. The public URL referenced by the project is `https://praneeth-rdy.github.io/CV-Buddy`.
+CV Buddy is a static HTML, CSS, and JavaScript application. It has no application server, database, framework, package installation, or build step. It is served at `https://cvbuddy.praneeth-rdy.com` (set by `CNAME`); old `praneeth-rdy.com/CV-Buddy/` and `praneeth-rdy.github.io/CV-Buddy/` links redirect there.
 
 ## Files and responsibilities
 
@@ -61,6 +61,19 @@ Earlier versions stored a JSON-encoded HTML string. `decodeDraft()` accepts both
 `cleanHTML()` removes executable markup, event handlers, and editing UI attributes from the stored document. It retains document structure, rich-text tags, supported inline presentation properties, and supported links/images. It operates on a parsed copy, not the live editing host. Changes to this cleanup must be checked against block copy/paste and formatting persistence.
 
 Save is also available through Options and Ctrl/Cmd + S inside the CV. Pending edits are saved when the document becomes hidden and before leaving. A failed save leaves the draft dirty, displays a warning, and requests the browser's unsaved-changes protection on navigation.
+
+## Move to cvbuddy.praneeth-rdy.com
+
+CV Buddy used to be served at `praneeth-rdy.com/CV-Buddy/`. Browsers keep `localStorage` per origin, so drafts saved there are not visible on the new address. `migrate.js`, loaded before `editor.js` on every page, copies them over once:
+
+1. On `cvbuddy.praneeth-rdy.com`, if `cvbuddy:migrated` is not set, it loads `https://praneeth-rdy.com/cv-buddy-bridge.html` (in the praneeth-rdy.github.io repo) in a hidden frame.
+2. The bridge reads the storage keys above (and their `:beforeReset` backups) on the old origin and posts them to `https://cvbuddy.praneeth-rdy.com` only.
+3. Each value is written only if that key is empty here, so nothing saved on the new address is overwritten. `cvbuddy:migrated` is then set, and if a draft moved, a one-time notice thanks the user and says their drafts came along.
+4. `CVBuddyEditor.init()` waits for this (at most 4 seconds) before reading a draft. If the old site cannot be reached, the editor starts anyway and the copy is retried on the next visit.
+
+The two hosts are the same site (`praneeth-rdy.com`), so browsers do not partition the frame's storage. Keep the bridge page published for as long as old drafts may need to move.
+
+## Limits
 
 There is one draft per template, not multiple named documents or a cloud account. Separate browsers, origins, and file URLs may use different stores. Private browsing, quota limits, or clearing site data can remove or prevent persistence. There is no cross-tab conflict resolution; avoid editing the same template in multiple tabs.
 

@@ -1,6 +1,12 @@
 /* Shared, browser-only editor. Existing per-template storage keys are preserved. */
 window.CVBuddyEditor = {
-  init({ storageKey, name, typography = { recommendedSize: 'medium', recommendedFont: 'arial', legacyFont: 'arial', fonts: [{ id: 'arial', label: 'Arial' }, { id: 'georgia', label: 'Georgia' }, { id: 'times', label: 'Times New Roman' }] } }) {
+  // Waits for the one-time draft migration (migrate.js) so a moved draft is loaded, not the sample.
+  init(options) {
+    const start = () => this.start(options);
+    if (window.CVBuddyMigration) window.CVBuddyMigration.then(start, start);
+    else start();
+  },
+  start({ storageKey, name, typography = { recommendedSize: 'medium', recommendedFont: 'arial', legacyFont: 'arial', fonts: [{ id: 'arial', label: 'Arial' }, { id: 'georgia', label: 'Georgia' }, { id: 'times', label: 'Times New Roman' }] } }) {
     const cv = document.getElementById('cv');
     if (!cv) return;
     const original = cv.innerHTML;

@@ -2,7 +2,7 @@
 
 A free, open-source CV editor built with HTML, CSS, and JavaScript. Edit the final document directly in your browser, then save it as a PDF. No account or installation is required to use the website.
 
-[Open CV Buddy](https://praneeth-rdy.github.io/CV-Buddy/) · [Documentation](docs/README.md) · [Report an issue](https://github.com/praneeth-rdy/CV-Buddy/issues)
+[Open CV Buddy](https://cvbuddy.praneeth-rdy.com/) · [Documentation](docs/README.md) · [Report an issue](https://github.com/praneeth-rdy/CV-Buddy/issues)
 
 ## Using the editor
 
