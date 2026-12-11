@@ -73,6 +73,10 @@ CV Buddy used to be served at `praneeth-rdy.com/CV-Buddy/`. Browsers keep `local
 
 The two hosts are the same site (`praneeth-rdy.com`), so browsers do not partition the frame's storage. Keep the bridge page published for as long as old drafts may need to move.
 
+## Analytics
+
+`analytics.js`, loaded on every page, adds Google Analytics 4 (property `cvbuddy.praneeth-rdy.com`, `G-XG9Y8K39F9`) for page views. It runs only on `cvbuddy.praneeth-rdy.com`, so local copies are not counted, and it never reads the CV.
+
 ## Limits
 
 There is one draft per template, not multiple named documents or a cloud account. Separate browsers, origins, and file URLs may use different stores. Private browsing, quota limits, or clearing site data can remove or prevent persistence. There is no cross-tab conflict resolution; avoid editing the same template in multiple tabs.
