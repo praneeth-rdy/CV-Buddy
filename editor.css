@@ -72,7 +72,7 @@
 /* Role-based size variants: change text hierarchy, never document zoom or print-only CSS. */
 #cv { --cv-scale: 1; --cv-gap: 10px; --cv-logo: 90px; --cv-title: 26px; --cv-section: 20px; --cv-subtitle: 20px; --cv-body: 16px; --cv-table: 16px; --cv-table-heading: 16px; --cv-meta: 16px; }
 #cv.iitm-cv-container { --cv-gap: 20px; --cv-logo: 150px; --cv-title: 38px; --cv-section: 24px; --cv-subtitle: 24px; --cv-table-heading: 18px; }
-#cv.iitb-cv-container { --cv-title: 16px; --cv-section: 18px; --cv-subtitle: 16px; }
+#cv.iitb-cv-container { --cv-title: 24px; --cv-section: 18px; --cv-subtitle: 18px; }
 #cv[data-size="xsmall"] { --cv-scale: .75; }
 #cv[data-size="small"] { --cv-scale: .875; }
 #cv[data-size="large"] { --cv-scale: 1.125; }

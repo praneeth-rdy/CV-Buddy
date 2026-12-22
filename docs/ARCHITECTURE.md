@@ -104,15 +104,15 @@ Medium uses the role sizes below. X-Small multiplies them by `0.75`, close to th
 
 | Text role | Classic medium | Contemporary medium | Editorial medium |
 | --- | --- | --- | --- |
-| Main title/name | 26 px | 38 px | 16 px |
+| Main title/name | 26 px | 38 px | 24 px |
 | Section heading | 20 px | 24 px | 18 px |
-| Institute subtitle | 20 px | 24 px | 16 px |
+| Institute subtitle | 20 px | 24 px | 18 px |
 | Body and bullets | 16 px | 16 px | 16 px |
 | Education cells | 16 px | 16 px | 16 px |
 | Education headings | 16 px | 18 px | 16 px |
 | Contact and supporting text | 16 px | 16 px | 16 px |
 
-The medium hierarchy follows the original templates. Change the role variables and their tests together if a template needs a new hierarchy. Recommended settings and available font choices are listed in the [documentation index](README.md).
+The medium hierarchy follows the original templates, except that Editorial's name and institute line are larger than the original's flat 16 px so the name stays above the section headings at every size. Change the role variables and their tests together if a template needs a new hierarchy. Recommended settings and available font choices are listed in the [documentation index](README.md).
 
 Open Sans, EB Garamond, and Varela Round come from the original Google Fonts imports. Arial, Georgia, and Times New Roman use local fonts with fallbacks. Font availability may vary by system; the browser resolves the same stack in the editor and print output.
 
