@@ -18,9 +18,9 @@ Each template defines its own font choices and recommended size. Recommendations
 
 | Template | Directory | Recommended size | Recommended font | Other font choices |
 | --- | --- | --- | --- | --- |
-| Classic | `iitkgp/` | Small | Open Sans | Arial, Georgia |
-| Contemporary | `iitm/` | Medium | Arial | Varela Round, Georgia |
-| Editorial | `iitb/` | Medium | EB Garamond | Times New Roman, Arial |
+| Classic | `iitkgp/` | X-Small | Open Sans | Arial, Georgia |
+| Contemporary | `iitm/` | X-Small | Varela Round | Arial, Georgia |
+| Editorial | `iitb/` | X-Small | EB Garamond | Times New Roman, Arial |
 
 ## Repository conventions
 
