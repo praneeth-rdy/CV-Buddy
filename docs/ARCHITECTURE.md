@@ -118,7 +118,7 @@ Open Sans, EB Garamond, and Varela Round come from the original Google Fonts imp
 
 ## Document geometry and printing
 
-The document has a shared width of 210 mm, minimum height of 297 mm, and 10 mm internal padding. It can grow vertically with its content. A `ResizeObserver` adjusts a display-only scale transform to fit the available viewport and keeps the surrounding wrapper's dimensions aligned. There is no size toggle.
+The document has a shared width of 210 mm, minimum height of 297 mm, and 4.2 mm internal padding (8.4 mm for IIT Madras), matching the original templates' printed margins. It can grow vertically with its content. A `ResizeObserver` adjusts a display-only scale transform to fit the available viewport and keeps the surrounding wrapper's dimensions aligned. There is no size toggle.
 
 Printing uses A4 with zero page margins because padding belongs to the document itself. The print stylesheet hides controls, removes the display transform and paper shadow, and positions the document. It does not change font sizes, text colors, backgrounds, content width, or padding. `print-color-adjust: exact` requests color preservation.
 
