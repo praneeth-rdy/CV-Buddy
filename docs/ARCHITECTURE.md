@@ -100,7 +100,7 @@ Typography configuration lives in each template's `main.js`:
 
 `#cv` receives `data-size` and `data-font`. CSS applies these settings to the entire document. Inline bold, italic, underline, and supported colors remain available, while the selected size/font preset establishes the overall hierarchy.
 
-Medium uses the role sizes below. X-Small multiplies them by `0.707`, which reproduces the density of the original templates (they printed on an A3-width layout scaled down to A4); Small by `0.875`; Large multiplies them by `1.125`. These factors change font sizes, not document width or screen zoom.
+Medium uses the role sizes below. X-Small multiplies them by `0.75`, close to the density of the original templates (they printed on an A3-width layout scaled down to A4, about `0.707`); Small by `0.875`; Large multiplies them by `1.125`. These factors change font sizes, not document width or screen zoom.
 
 | Text role | Classic medium | Contemporary medium | Editorial medium |
 | --- | --- | --- | --- |
