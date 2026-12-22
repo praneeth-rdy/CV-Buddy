@@ -46,7 +46,7 @@ A longer CV may occupy multiple pages. Do not silently shrink text to force one 
 
 ## Typography is a document style
 
-Small, Medium, and Large are coordinated typography variants, not zoom levels or individual point-size controls. A preset covers the main name/title, section titles, institute subtitle, education table, bullets, and supporting text together.
+X-Small, Small, Medium, and Large are coordinated typography variants, not zoom levels or individual point-size controls. A preset covers the main name/title, section titles, institute subtitle, education table, bullets, and supporting text together.
 
 Each template owns three font options and a recommended font/size pair. New drafts start with those recommendations. Saved choices survive reloads. Existing HTML-only drafts use their original template font and medium sizing when first loaded.
 

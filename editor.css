@@ -71,6 +71,7 @@
 #cv { --cv-scale: 1; --cv-title: 26px; --cv-section: 20px; --cv-subtitle: 20px; --cv-body: 16px; --cv-table: 16px; --cv-table-heading: 16px; --cv-meta: 16px; }
 #cv.iitm-cv-container { --cv-title: 38px; --cv-section: 24px; --cv-subtitle: 24px; --cv-table-heading: 18px; }
 #cv.iitb-cv-container { --cv-title: 16px; --cv-section: 18px; --cv-subtitle: 16px; }
+#cv[data-size="xsmall"] { --cv-scale: .707; }
 #cv[data-size="small"] { --cv-scale: .875; }
 #cv[data-size="large"] { --cv-scale: 1.125; }
 #cv[data-size] { font-size: calc(var(--cv-body) * var(--cv-scale)) !important; }

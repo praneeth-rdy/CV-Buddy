@@ -2,7 +2,7 @@ CVBuddyEditor.init({
   storageKey: 'iitkgpCvData',
   name: 'IIT Kharagpur',
   typography: {
-    recommendedSize: 'small',
+    recommendedSize: 'xsmall',
     recommendedFont: 'open-sans',
     legacyFont: 'open-sans',
     fonts: [

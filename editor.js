@@ -6,7 +6,7 @@ window.CVBuddyEditor = {
     if (window.CVBuddyMigration) window.CVBuddyMigration.then(start, start);
     else start();
   },
-  start({ storageKey, name, typography = { recommendedSize: 'medium', recommendedFont: 'arial', legacyFont: 'arial', fonts: [{ id: 'arial', label: 'Arial' }, { id: 'georgia', label: 'Georgia' }, { id: 'times', label: 'Times New Roman' }] } }) {
+  start({ storageKey, name, typography = { recommendedSize: 'xsmall', recommendedFont: 'arial', legacyFont: 'arial', fonts: [{ id: 'arial', label: 'Arial' }, { id: 'georgia', label: 'Georgia' }, { id: 'times', label: 'Times New Roman' }] } }) {
     const cv = document.getElementById('cv');
     if (!cv) return;
     const original = cv.innerHTML;
@@ -30,7 +30,7 @@ window.CVBuddyEditor = {
       return {
         html: draft.html,
         appearance: {
-          size: ['small', 'medium', 'large'].includes(draft.appearance?.size) ? draft.appearance.size : defaultAppearance.size,
+          size: ['xsmall', 'small', 'medium', 'large'].includes(draft.appearance?.size) ? draft.appearance.size : defaultAppearance.size,
           font: typography.fonts.some(font => font.id === draft.appearance?.font) ? draft.appearance.font : defaultAppearance.font
         }
       };
@@ -91,7 +91,7 @@ window.CVBuddyEditor = {
                 <span class="control-label" id="fontLabel">Font</span>
                 <div class="font-picker"><button id="fontFamily" type="button" role="combobox" aria-expanded="false" aria-haspopup="listbox" aria-controls="fontOptions" aria-labelledby="fontLabel fontChoice"><span id="fontChoice"></span><svg class="font-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></button><div id="fontOptions" role="listbox" aria-labelledby="fontLabel" hidden></div></div>
                 <span class="control-label" id="sizeLabel">Text size</span>
-                <div class="size-options" role="group" aria-labelledby="sizeLabel"><button type="button" data-size="small" aria-pressed="false">Small</button><button type="button" data-size="medium" aria-pressed="false">Medium</button><button type="button" data-size="large" aria-pressed="false">Large</button></div>
+                <div class="size-options" role="group" aria-labelledby="sizeLabel"><button type="button" data-size="xsmall" aria-pressed="false">X-Small</button><button type="button" data-size="small" aria-pressed="false">Small</button><button type="button" data-size="medium" aria-pressed="false">Medium</button><button type="button" data-size="large" aria-pressed="false">Large</button></div>
                 <p class="size-note" id="sizeRecommendation"></p>
               </div>
               <div class="appearance">
@@ -123,7 +123,7 @@ window.CVBuddyEditor = {
         </tbody></table>
         <p><strong>Lists:</strong> Enter adds the next bullet. Enter again on an empty bullet leaves the list. Shift + Enter adds a line within a bullet.</p>
         <p><strong>Blocks:</strong> Select and copy a heading, list, or section, then paste it where you want the copy. Your browser preserves rich-text formatting.</p>
-        <p><strong>Typography:</strong> Options contains font choices and Small, Medium, and Large styles for the whole CV. Recommended settings vary by template. Larger text may use more pages; the printed styles match the editor.</p>
+        <p><strong>Typography:</strong> Options contains font choices and X-Small, Small, Medium, and Large styles for the whole CV. Recommended settings vary by template. Larger text may use more pages; the printed styles match the editor.</p>
         <p class="ai-help"><strong>Want help writing?</strong> Browser extensions such as <a href="https://support.claude.com/en/articles/12012173-get-started-with-claude-in-chrome" target="_blank" rel="noopener noreferrer">Claude in Chrome</a> or <a href="https://help.openai.com/en/articles/20001277-using-the-built-in-browser-in-the-chatgpt-desktop-app" target="_blank" rel="noopener noreferrer">ChatGPT’s browser extension</a> can help draft or fill your CV using the details you provide. Review the suggestions and keep only accurate information about your experience.</p>
         <div class="dialog-actions"><button class="button button-primary" id="closeHelp" type="button" autofocus>Got it</button></div>
       </dialog>
@@ -166,7 +166,7 @@ window.CVBuddyEditor = {
       option.addEventListener('click', () => chooseFont(index));
       $('fontOptions').append(option);
     }
-    $('sizeRecommendation').textContent = `Recommended for this template: ${typography.recommendedSize}.`;
+    $('sizeRecommendation').textContent = `Recommended for this template: ${({ xsmall: 'X-Small', small: 'Small', medium: 'Medium', large: 'Large' })[typography.recommendedSize] || typography.recommendedSize}.`;
 
     function announce(message, error = false) {
       clearTimeout(messageTimer);

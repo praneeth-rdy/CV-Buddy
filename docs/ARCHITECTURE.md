@@ -93,14 +93,14 @@ An unreadable current draft pauses autosave to avoid overwriting the stored data
 
 Typography configuration lives in each template's `main.js`:
 
-- `recommendedSize`: `small`, `medium`, or `large` for a new draft or reset.
+- `recommendedSize`: `xsmall`, `small`, `medium`, or `large` for a new draft or reset.
 - `recommendedFont`: a font identifier from that template's choices.
 - `legacyFont`: the template's original font for HTML-only drafts.
 - `fonts`: three `{ id, label }` choices shown in the font picker.
 
 `#cv` receives `data-size` and `data-font`. CSS applies these settings to the entire document. Inline bold, italic, underline, and supported colors remain available, while the selected size/font preset establishes the overall hierarchy.
 
-Medium uses the role sizes below. Small multiplies them by `0.875`; Large multiplies them by `1.125`. These factors change font sizes, not document width or screen zoom.
+Medium uses the role sizes below. X-Small multiplies them by `0.707`, which reproduces the density of the original templates (they printed on an A3-width layout scaled down to A4); Small by `0.875`; Large multiplies them by `1.125`. These factors change font sizes, not document width or screen zoom.
 
 | Text role | Classic medium | Contemporary medium | Editorial medium |
 | --- | --- | --- | --- |

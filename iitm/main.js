@@ -2,7 +2,7 @@ CVBuddyEditor.init({
   storageKey: 'iitmCvData',
   name: 'IIT Madras',
   typography: {
-    recommendedSize: 'medium',
+    recommendedSize: 'xsmall',
     recommendedFont: 'arial',
     legacyFont: 'varela-round',
     fonts: [

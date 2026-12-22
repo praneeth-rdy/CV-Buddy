@@ -19,10 +19,10 @@ The repository has no checked-in test runner or CI configuration. Manual browser
 
 ## Typography and help
 
-For each template, check all three size presets and all three offered fonts.
+For each template, check all four size presets and all three offered fonts.
 
 - A fresh draft selects that template's recommended font and size. The recommendation is visible in the controls.
-- Small, Medium, and Large change name/title, section headings, education cells/headings, bullets, and contact text together. Document width and padding do not change.
+- X-Small, Small, Medium, and Large change name/title, section headings, education cells/headings, bullets, and contact text together. Document width and padding do not change.
 - The styled font picker displays three choices using their fonts. It supports pointer selection, arrows, Home/End, Enter/Space, Escape, Tab, and typing the beginning of a font name.
 - Opening the picker and pressing Escape does not change the font. Selecting a font changes the document and the selected state immediately.
 - Changing fonts or size does not clear content, turn editing off, or discard bold/italic styling.
@@ -45,7 +45,7 @@ Use throwaway browser contexts for these checks. Do not clear a contributor's pe
 
 ## Screen and print fidelity
 
-Run the following checks for every template, size preset, and font option. This is a 27-combination matrix across the three current templates.
+Run the following checks for every template, size preset, and font option. This is a 36-combination matrix across the three current templates.
 
 1. Wait for `document.fonts.ready` and images to finish loading.
 2. Record computed font family, size, weight, style, line height, foreground/background colors, content width, padding, table layout, and heading borders for the CV and its descendants.

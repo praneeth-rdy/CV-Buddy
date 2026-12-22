@@ -2,7 +2,7 @@ CVBuddyEditor.init({
   storageKey: 'iitbCvData',
   name: 'IIT Bombay',
   typography: {
-    recommendedSize: 'medium',
+    recommendedSize: 'xsmall',
     recommendedFont: 'eb-garamond',
     legacyFont: 'eb-garamond',
     fonts: [
