@@ -70,8 +70,8 @@
 .editor-page #cv li.entry-context::marker { content: ''; }
 .editor-page #cv input { display: none; }
 /* Role-based size variants: change text hierarchy, never document zoom or print-only CSS. */
-#cv { --cv-scale: 1; --cv-title: 26px; --cv-section: 20px; --cv-subtitle: 20px; --cv-body: 16px; --cv-table: 16px; --cv-table-heading: 16px; --cv-meta: 16px; }
-#cv.iitm-cv-container { --cv-title: 38px; --cv-section: 24px; --cv-subtitle: 24px; --cv-table-heading: 18px; }
+#cv { --cv-scale: 1; --cv-gap: 10px; --cv-logo: 90px; --cv-title: 26px; --cv-section: 20px; --cv-subtitle: 20px; --cv-body: 16px; --cv-table: 16px; --cv-table-heading: 16px; --cv-meta: 16px; }
+#cv.iitm-cv-container { --cv-gap: 20px; --cv-logo: 150px; --cv-title: 38px; --cv-section: 24px; --cv-subtitle: 24px; --cv-table-heading: 18px; }
 #cv.iitb-cv-container { --cv-title: 16px; --cv-section: 18px; --cv-subtitle: 16px; }
 #cv[data-size="xsmall"] { --cv-scale: .707; }
 #cv[data-size="small"] { --cv-scale: .875; }
@@ -85,6 +85,11 @@
 #cv[data-size] th { font-size: calc(var(--cv-table-heading) * var(--cv-scale)) !important; }
 #cv[data-size] .contact-line, #cv[data-size] .entry-context, #cv[data-size] li.heading > span:last-child { font-size: calc(var(--cv-meta) * var(--cv-scale)) !important; }
 #cv[data-size] li::marker { font-size: 1em !important; }
+#cv[data-size] .list-table td::before { font-size: 1em !important; }
+/* Spacing and logo follow the size preset too (identical to the template CSS at Medium). */
+#cv[data-size] .section-heading { margin-top: calc(var(--cv-gap) * var(--cv-scale)) !important; }
+#cv[data-size] .header img { width: calc(var(--cv-logo) * var(--cv-scale)); }
+#cv.iitb-cv-container[data-size] .header { margin-bottom: calc(15px * var(--cv-scale)); }
 [data-font="open-sans"] { --cv-font: 'Open Sans', Arial, sans-serif; }
 [data-font="varela-round"] { --cv-font: 'Varela Round', Arial, sans-serif; }
 [data-font="eb-garamond"] { --cv-font: 'EB Garamond', Georgia, serif; }
